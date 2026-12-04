@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주식 뉴스 클리핑 · 2026-12-04</title>
+<style>
+  /* Metro (Modern UI) style: flat color tiles, square corners, light large type, no shadows */
+  :root{
+    --ink:#1f1f1f; --muted:#6b6b6b; --bg:#ffffff; --panel:#f3f3f3; --line:#e1e1e1;
+    --cobalt:#0050ef; --blue:#2d89ef; --teal:#00aba9; --green:#00a300; --emerald:#1e7145;
+    --orange:#e3a21a; --red:#e51400; --magenta:#d80073; --purple:#7e3878; --violet:#603cba; --steel:#647687;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI","Malgun Gothic","맑은 고딕","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    font-size:13.5px;line-height:1.55;word-break:keep-all}
+  .page{max-width:1120px;margin:0 auto;padding:28px 24px 36px}
+
+  /* Hero */
+  .hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:6px}
+  .kicker{margin:0;font-size:12px;letter-spacing:3px;color:var(--cobalt);font-weight:600}
+  h1{margin:0;font-size:44px;font-weight:300;letter-spacing:-1px;line-height:1.1}
+  .date{margin:4px 0 0;font-size:18px;font-weight:300;color:var(--muted)}
+  .tiles{display:flex;gap:6px;flex-wrap:wrap}
+  .tile{overflow:hidden;width:96px;height:96px;color:#fff;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between}
+  .tile b{font-size:34px;font-weight:300;line-height:1}
+  .tile span{font-size:11.5px;font-weight:600}
+  .t-blue{background:var(--blue)} .t-teal{background:var(--teal)} .t-green{background:var(--green)} .t-orange{background:var(--orange)}
+  .window{margin:0 0 18px;font-size:12px;color:var(--muted)}
+
+  .banner{background:var(--red);color:#fff;padding:10px 14px;margin-bottom:12px;font-weight:600}
+
+  /* Core 3 lines: wide tile */
+  .core{background:var(--cobalt);color:#fff;padding:16px 20px;margin-bottom:18px}
+  .core h2{margin:0 0 6px;font-size:20px;font-weight:300}
+  .core ol{margin:0;padding-left:20px}
+  .core li{margin:3px 0}
+
+  /* Article tiles */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .card{display:grid;grid-template-columns:78px 1fr;background:var(--panel);break-inside:avoid;
+    --c:var(--steel); outline:2px solid transparent;transition:outline-color .12s}
+  .card:hover{outline-color:var(--c)}
+  .card[data-cat="거시"]{--c:var(--violet)}
+  .card[data-cat="국내증시"]{--c:var(--red)}
+  .card[data-cat="해외증시"]{--c:var(--blue)}
+  .card[data-cat^="업종"]{--c:var(--emerald)}
+  .card[data-cat^="정책"]{--c:var(--magenta)}
+  .card .top{background:var(--c);color:#fff;padding:10px 8px;display:flex;flex-direction:column;gap:6px}
+  .rank{font-size:38px;font-weight:300;line-height:1}
+  .tag{font-size:11px;font-weight:600;line-height:1.3}
+  .body{padding:12px 16px 12px 14px;display:flex;flex-direction:column;min-width:0}
+  .src{font-size:11.5px;color:var(--muted)}
+  .card h3{margin:2px 0 8px;font-size:16px;font-weight:600;line-height:1.4;letter-spacing:-.2px}
+  .card h3 a{color:inherit;text-decoration:none}
+  .card h3 a:hover{color:var(--c)}
+  .sum{margin:0 0 8px;padding-left:16px}
+  .sum li{margin:1px 0}
+  .row{font-size:12.5px;margin:4px 0}
+  .row b{display:inline-block;margin-right:6px;padding:0 6px;background:var(--c);color:#fff;font-size:11px;font-weight:600}
+  .link{margin:auto 0 0;padding-top:6px;font-size:12px}
+  .link a{color:var(--c);word-break:break-all;font-weight:600}
+
+  footer{margin-top:20px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+  footer p{margin:3px 0}
+
+  @media (max-width:760px){
+    .grid{grid-template-columns:1fr}
+    h1{font-size:34px}
+    .tile{width:72px;height:72px} .tile b{font-size:24px}
+    .card{grid-template-columns:60px 1fr} .rank{font-size:28px}
+  }
+  @media print{
+    @page{size:A4;margin:8mm}
+    body{font-size:10px}
+    .page{padding:0;max-width:none}
+    h1{font-size:26px} .date{font-size:13px}
+    .tile{width:62px;height:62px;padding:5px 6px} .tile b{font-size:20px} .tile span{font-size:9px}
+    .window{margin-bottom:8px}
+    .core{padding:8px 12px;margin-bottom:8px} .core h2{font-size:14px}
+    .grid{gap:5px}
+    .card{grid-template-columns:44px 1fr} .rank{font-size:22px} .tag{font-size:8.5px}
+    .body{padding:6px 9px} .card h3{font-size:11.5px;margin-bottom:4px}
+    .row{font-size:9.5px} .link{font-size:9px}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div>
+      <p class="kicker">STOCK NEWS CLIPPING</p>
+      <h1>주식 뉴스 클리핑</h1>
+      <p class="date">2026-12-04 금요일</p>
+    </div>
+    <div class="tiles">
+      <div class="tile t-blue"><b>39</b><span>후보</span></div>
+      <div class="tile t-teal"><b>38</b><span>검증 통과</span></div>
+      <div class="tile t-green"><b>10</b><span>선정</span></div>
+      <div class="tile t-orange"><b>9.5</b><span>품질 점수 /10</span></div>
+    </div>
+  </header>
+  <p class="window">생성 2026-12-04 08:33 KST · 수집 기간 2026-12-03(목) 08:33 ~ 2026-12-04(금) 08:33 KST (24시간) · 후보 39건 → 검증 38건 → 선정 10건</p>
+
+  <section class="core">
+    <h2>오늘의 핵심 3줄</h2>
+    <ol>
+      <li>외국인 6거래일 연속 순매수에 코스피가 5518.27로 5500선을 되찾았고, 달러·원 환율은 1321.3원으로 26개월 만의 최저를 기록했다.</li>
+      <li>간밤 뉴욕은 AI 보안 위협 우려로 비트코인 급락과 보안주 급등이 엇갈렸고, 골드만삭스의 마이크론 상향에 반도체지수는 1만 선을 회복했다.</li>
+      <li>9일 연준 회의를 앞두고 미 실업수당 청구가 1969년 5월 이후 최저로 줄었고, 트럼프 대통령은 금리 인하를 공개 요구했다.</li>
+    </ol>
+  </section>
+
+  <main class="grid">
+    <article class="card" data-cat="국내증시">
+      <div class="top">
+        <span class="rank">01</span>
+        <span class="tag">국내증시</span>
+      </div>
+      <div class="body">
+        <span class="src">조선비즈 · 2026-12-03 15:33</span>
+        <h3><a href="https://biz.chosun.com/stock/stock_general/2026/12/03/UBSG4PXXP5GMZNONTO4YCKC6BE/" target="_blank" rel="noopener">[마켓뷰] 외국인 6거래일 연속 순매수…코스피, 한 달 만에 5500선 탈환</a></h3>
+        <ul class="sum">
+          <li>3일 코스피는 3.17% 오른 5518.27로 마감해 6거래일 연속 올랐고, 종가 5500선은 21거래일 만에 되찾았다.</li>
+          <li>외국인이 6거래일간 7조8862억원을 순매수했고, 기사는 증안펀드 가동 기대와 낙폭 과대 인식을 매수 배경으로 풀이했다.</li>
+          <li>미 하원의 에너지 인프라 법안(BAAJA) 통과로 전력기기주가 급등했고, 코스닥도 3.27% 오른 756.13에 마감했다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>기관도 4거래일 만에 순매수(7867억원)로 돌아서 외국인 단독 매수에서 수급이 넓어졌다는 점이 확인됐고, 오늘 장은 이 5500선 위에서 출발한다.</p>
+        <p class="row"><b>시사점</b>대신증권 이경민 연구원이 든 반등 논거는 실적보다 '낙폭 만회'에 가까워, 같은 연구원이 경계 요인으로 꼽은 미 국채금리·국제유가가 다시 오르면 반등 탄력이 먼저 약해질 수 있다.</p>
+        <p class="link">원문 ▸ <a href="https://biz.chosun.com/stock/stock_general/2026/12/03/UBSG4PXXP5GMZNONTO4YCKC6BE/" target="_blank" rel="noopener">https://biz.chosun.com/stock/stock_general/2026/12/03/UBSG4PXXP5GMZNONTO4YCKC6BE/</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="해외증시">
+      <div class="top">
+        <span class="rank">02</span>
+        <span class="tag">해외증시</span>
+      </div>
+      <div class="body">
+        <span class="src">연합뉴스 · 2026-12-04 07:00</span>
+        <h3><a href="https://www.yna.co.kr/view/AKR20261204009351072" target="_blank" rel="noopener">뉴욕증시, AI發 보안 위협·엔비디아 약세 속 혼조(종합)</a></h3>
+        <ul class="sum">
+          <li>3일(현지) 다우는 0.20% 내린 51,156.87, S&amp;P500은 0.06% 오른 7,405.98, 나스닥은 0.34% 오른 24,773.02에 마감했다.</li>
+          <li>AI·양자컴퓨팅이 기존 암호 체계를 위협할 수 있다는 우려 속에 NSA가 보안 개선을 촉구했고, 오픈AI 등 8개사가 지지 성명을 냈다.</li>
+          <li>비트코인은 한때 5만730달러로 2년여 만의 최저까지 밀렸고, 팔로알토(14.2%) 등 사이버 보안주는 두 자릿수로 급등했다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>AI 보안 이슈가 지수보다 업종별 등락을 크게 흔든 간밤 마감을 정리했고, 9일 연준 회의 전 금리선물 기대(0.25%포인트 인상 확률 92.1%)도 담았다.</p>
+        <p class="row"><b>시사점</b>같은 재료가 가상자산 관련주(스트래티지 −15.5%)엔 악재로, 보안주(팔로알토 +14.2%)엔 수요 확대 기대로 갈려 작동해, 나스닥 +0.34%라는 지수만으로는 간밤 업종별 충격의 크기를 읽기 어렵다.</p>
+        <p class="link">원문 ▸ <a href="https://www.yna.co.kr/view/AKR20261204009351072" target="_blank" rel="noopener">https://www.yna.co.kr/view/AKR20261204009351072</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="해외증시">
+      <div class="top">
+        <span class="rank">03</span>
+        <span class="tag">해외증시</span>
+      </div>
+      <div class="body">
+        <span class="src">연합뉴스 · 2026-12-04 07:12</span>
+        <h3><a href="https://www.yna.co.kr/view/AKR20261204014100009" target="_blank" rel="noopener">골드만삭스 '마이크론 매수' 상향에 메모리주 급반등</a></h3>
+        <ul class="sum">
+          <li>골드만삭스가 마이크론 투자의견을 '중립'에서 '매수'로 올리자 3일(현지) 메모리 반도체주가 일제히 급반등했다.</li>
+          <li>골드만은 AI 서버 수요로 D램 수급 긴장이 내년까지 이어지고, 신규 데이터센터 건설이 2028년 57GW로 늘 것으로 봤다.</li>
+          <li>SK하이닉스 ADR이 6.9% 오른 140.4달러에 마감했고, 필라델피아반도체지수는 3.9% 올라 1만 선(10,002.3)을 되찾았다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>엔비디아가 황 CEO 청문회로 약세였는데도 반도체지수를 1만 선 위로 끌어올린 계기는 증권사의 투자의견 상향이었다. SK하이닉스 ADR 상승 폭(6.9%)은 국내 메모리 대형주의 개장 전 참고치다.</p>
+        <p class="row"><b>시사점</b>골드만 스스로 업계 대규모 증설과 2028년 수요 불확실성을 위험으로 명시한 상태라, 17일 마이크론 실적 발표가 D램 수급 긴장 전망을 실제 숫자로 확인하는 첫 시험대가 된다.</p>
+        <p class="link">원문 ▸ <a href="https://www.yna.co.kr/view/AKR20261204014100009" target="_blank" rel="noopener">https://www.yna.co.kr/view/AKR20261204014100009</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">04</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">뉴스1 · 2026-12-03 16:45</span>
+        <h3><a href="https://www.news1.kr/finance/general-stock/6375275" target="_blank" rel="noopener">달러·원 환율 1321.3원 '26개월만 최저'…수출기업 달러 매도(종합)</a></h3>
+        <ul class="sum">
+          <li>3일 달러·원 주간종가가 4.9원 내린 1321.3원으로, 2024년 10월 2일(1319.3원) 이후 가장 낮았다.</li>
+          <li>코스피 급등에 따른 외국인 매수와 반도체 수출 호조로 나온 수출기업 달러 매도(네고)가 하락 요인으로 꼽혔다.</li>
+          <li>장중에는 1318.5원까지 내려 연중 최저를 새로 썼고, 종가도 기존 연중 최저(10월 26일 1323.1원)를 밑돌았다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>지난 1일 브리핑의 1320원대 중반(장중)에서 더 내려가 종가 기준 연중 최저를 경신했다는 점이 새로운 사실이다.</p>
+        <p class="row"><b>시사점</b>우리은행 분석에선 수출 네고·외국인 매수와 수입 결제·해외주식용 달러 매수가 맞서 있어, 4일(현지) 미 고용보고서가 달러를 어느 쪽으로 밀지에 따라 종가 기준 1320원 하향 돌파 여부가 달라진다.</p>
+        <p class="link">원문 ▸ <a href="https://www.news1.kr/finance/general-stock/6375275" target="_blank" rel="noopener">https://www.news1.kr/finance/general-stock/6375275</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">05</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">CNBC · 2026-12-04 06:08</span>
+        <h3><a href="https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html" target="_blank" rel="noopener">Trump says he received phone call from Warsh ahead of Fed meeting</a></h3>
+        <ul class="sum">
+          <li>트럼프 대통령은 3일(현지) 케빈 워시 연준의장에게서 전화를 받아 경제를 논의했다고 밝혔다.</li>
+          <li>트럼프는 워시가 고용 수치와 빠른 제조공장 신설을 들어 경제를 높이 평가했다고 전하며, 금리는 내려야 한다고 말했다.</li>
+          <li>연준은 9월 0.25%포인트 인상에 이어 다음 주 회의에서 추가 인상이 널리 예상되며, 이번 발언에는 논평을 거부했다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>회의를 엿새 앞두고 대통령이 의장과의 직접 통화와 인하 요구를 공개해, 워시가 통화 내용 언급을 피해 온 연준 독립성 문제가 회의 직전 다시 불거졌다.</p>
+        <p class="row"><b>시사점</b>대통령의 인하 요구와 시장의 인상 예상이 정면으로 엇갈린 상태여서, 9일 회의가 인상 폭뿐 아니라 추가 인상 여지를 어떻게 표현하느냐가 시장 금리의 방향을 정한다.</p>
+        <p class="link">원문 ▸ <a href="https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">06</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">연합뉴스 · 2026-12-04 04:16</span>
+        <h3><a href="https://www.yna.co.kr/view/AKR20261204004600072" target="_blank" rel="noopener">美 신규 실업수당 청구 18만1천건…57년여 만에 최저</a></h3>
+        <ul class="sum">
+          <li>미 노동부 집계로 지난주(11월 22∼28일) 신규 실업수당 청구는 18만1천건으로 전주보다 8천건 줄었다.</li>
+          <li>1969년 5월 이후 최저로, 올해 주간 청구는 23만건을 넘은 적이 없고 9월 중순 이후 20만건 안팎을 오갔다.</li>
+          <li>제프리스 이코노미스트는 추수감사절 전후 계절조정 왜곡 가능성을 지적했고, 4일(현지) 11월 고용보고서가 나온다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>11월 고용보고서 발표 하루 전에 나온 해고 지표로, 9일 연준 회의를 앞둔 고용 판단의 직전 재료다.</p>
+        <p class="row"><b>시사점</b>청구 감소가 명절 왜곡일 가능성이 제기된 터라, 비농업 고용이 팩트셋 전망치(9만개 증가)를 웃도는지가 '견조한 고용' 해석을 굳히는 기준이 된다.</p>
+        <p class="link">원문 ▸ <a href="https://www.yna.co.kr/view/AKR20261204004600072" target="_blank" rel="noopener">https://www.yna.co.kr/view/AKR20261204004600072</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="업종·종목">
+      <div class="top">
+        <span class="rank">07</span>
+        <span class="tag">업종·종목</span>
+      </div>
+      <div class="body">
+        <span class="src">한국경제 · 2026-12-04 06:00</span>
+        <h3><a href="https://www.hankyung.com/article/2026120376726" target="_blank" rel="noopener">증권사 3분기 순익 2조…전분기비 60% 급감</a></h3>
+        <ul class="sum">
+          <li>금감원 집계 결과 61개 증권사의 3분기 순이익은 2조619억원으로 전분기보다 60.3% 줄었다.</li>
+          <li>거래대금 감소로 수탁 수수료가 40.4% 줄었고, 국내 증시 하락에 자기매매 손익도 67.2% 감소했다.</li>
+          <li>환율 하락에 외환 관련 이익은 늘었고, ROE는 1.9%로 3%포인트 내렸지만 모든 증권사가 NCR 규제를 충족했다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>금감원이 4일 내놓은 공식 집계로, 증시 하락기였던 3분기의 거래 위축이 증권업 이익을 얼마나 깎았는지 처음 수치로 확인된다.</p>
+        <p class="row"><b>시사점</b>감익이 수수료·자기매매처럼 거래량과 지수에 연동된 항목에 몰려 있어, 최근 코스피 반등이 거래대금 회복으로 번질지가 4분기 업종 실적 반전의 조건이다.</p>
+        <p class="link">원문 ▸ <a href="https://www.hankyung.com/article/2026120376726" target="_blank" rel="noopener">https://www.hankyung.com/article/2026120376726</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="정책·규제">
+      <div class="top">
+        <span class="rank">08</span>
+        <span class="tag">정책·규제</span>
+      </div>
+      <div class="body">
+        <span class="src">한국경제 · 2026-12-03 17:21</span>
+        <h3><a href="https://www.hankyung.com/article/2026120381236" target="_blank" rel="noopener">'김용범표' 자본시장 대전환위 공식 출범…행동주의 전면 '눈길'</a></h3>
+        <ul class="sum">
+          <li>대통령 지시로 꾸려진 민간 개혁기구 '자본시장 대전환위원회'가 3일 김용범 위원장 주재로 첫 회의를 열었다.</li>
+          <li>지난달 13일 정책간담회 후속 조치로, 시장 공정성·주주 중심 경영·증시 수요 기반 확대를 핵심 과제로 정했다.</li>
+          <li>위원 9명에 행동주의 운용사 트러스톤·얼라인 대표가 포함됐고, 국제자문단(IAC)과 정부 지원단도 꾸린다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>주주환원 확대를 요구해 온 운용사 대표들이 개혁안을 짜는 기구에 들어갔고, 김 위원장이 "대주주 1주의 가치는 일반주주 1주의 가치와 같다"는 원칙을 내걸어 방향이 분명해졌다.</p>
+        <p class="row"><b>시사점</b>위원회가 개혁 전반에 파급력이 큰 '킹핀' 과제를 골라 먼저 추진하겠다고 밝혀, 자사주 매입 여력 확대 같은 증시 수요 기반 과제가 그 첫 목록에 오르는지가 개혁 속도를 보여줄 첫 신호다.</p>
+        <p class="link">원문 ▸ <a href="https://www.hankyung.com/article/2026120381236" target="_blank" rel="noopener">https://www.hankyung.com/article/2026120381236</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="업종·종목">
+      <div class="top">
+        <span class="rank">09</span>
+        <span class="tag">업종·종목</span>
+      </div>
+      <div class="body">
+        <span class="src">조선일보 · 2026-12-04 07:52</span>
+        <h3><a href="https://www.chosun.com/economy/stock-finance/2026/12/04/MU2WCMTDMZRGMZJSG4ZGGMJXMU/" target="_blank" rel="noopener">내년 국방예산 70조원…대신證 "한화에어로·LIG D&amp;A 등 방산주 수혜"</a></h3>
+        <ul class="sum">
+          <li>2일 국회를 통과한 825조원 규모 2027년 예산안에서 국방 예산은 7.3% 늘어난 72조6000억원으로 편성됐다.</li>
+          <li>방위력개선비는 11.7% 늘어난 22조3000억원, 자주국방 관련 예산은 32.1% 늘어난 11조9000억원이다.</li>
+          <li>AI·유무인 복합체계(7213억원, 45.2%↑)와 국방 AI(3363억원, 110.2%↑) 예산의 증가 폭이 특히 컸다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>대신증권이 4일 국회에서 확정된 내년 국방예산을 항목별로 분석한 내용으로, 증액이 어느 사업에 몰렸는지 확정 수치로 짚어 준다.</p>
+        <p class="row"><b>시사점</b>증가 폭이 무기 도입(방위력개선비)과 무인·AI 분야에 쏠려 있어, 방산 업종 안에서도 해당 사업 비중에 따라 예산 확대의 효과가 갈릴 수 있다.</p>
+        <p class="link">원문 ▸ <a href="https://www.chosun.com/economy/stock-finance/2026/12/04/MU2WCMTDMZRGMZJSG4ZGGMJXMU/" target="_blank" rel="noopener">https://www.chosun.com/economy/stock-finance/2026/12/04/MU2WCMTDMZRGMZJSG4ZGGMJXMU/</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">10</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">중앙일보 · 2026-12-03 16:42</span>
+        <h3><a href="https://www.joongang.co.kr/article/25484385" target="_blank" rel="noopener">S&amp;P "반도체 호황에 한국 올해 3.7% 성장, 내년 1인당 GDP 5만달러 가능"</a></h3>
+        <ul class="sum">
+          <li>S&amp;P글로벌레이팅스는 한국 실질 GDP 성장률을 올해 3.7%, 내년 3.0%로 전망했다.</li>
+          <li>반도체 호황이 2027년까지 이어지며 법인세 중심의 세수 증가와 재정 확대를 뒷받침할 것으로 봤다.</li>
+          <li>원화 강세를 반영하면 1인당 GDP가 올해 4만3000달러에 근접하고 내년 5만달러를 넘을 수 있다고 했다.</li>
+        </ul>
+        <p class="row"><b>선정이유</b>국제신용평가사가 반도체 호황의 거시·재정 효과를 수치로 제시해, 2일 국회를 통과한 예산안(세입 25.7% 확대)의 재원 배경을 외부 시각에서 설명해 준다.</p>
+        <p class="row"><b>시사점</b>S&amp;P는 호황이 성숙 단계에 들면 반도체 경기 변동성이 핵심 위험이 된다고 경고해, 향후 2~3년 HBM 흐름에 성장률뿐 아니라 세수와 국가신용 평가까지 함께 걸려 있다는 뜻이다.</p>
+        <p class="link">원문 ▸ <a href="https://www.joongang.co.kr/article/25484385" target="_blank" rel="noopener">https://www.joongang.co.kr/article/25484385</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>출처: 조선비즈, 연합뉴스(3), 뉴스1, CNBC, 한국경제(2), 조선일보, 중앙일보</p>
+    <p>본 브리핑은 정보 제공용이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다. 요약은 원문을 바탕으로 재구성했으며 저작권은 각 언론사에 있습니다.</p>
+  </footer>
+</div>
+</body>
+</html>

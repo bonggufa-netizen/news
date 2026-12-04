@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주식 뉴스 클리핑 · 2026-11-26</title>
+<style>
+  /* Metro (Modern UI) style: flat color tiles, square corners, light large type, no shadows */
+  :root{
+    --ink:#1f1f1f; --muted:#6b6b6b; --bg:#ffffff; --panel:#f3f3f3; --line:#e1e1e1;
+    --cobalt:#0050ef; --blue:#2d89ef; --teal:#00aba9; --green:#00a300; --emerald:#1e7145;
+    --orange:#e3a21a; --red:#e51400; --magenta:#d80073; --purple:#7e3878; --violet:#603cba; --steel:#647687;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI","Malgun Gothic","맑은 고딕","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    font-size:13.5px;line-height:1.55;word-break:keep-all}
+  .page{max-width:1120px;margin:0 auto;padding:28px 24px 36px}
+
+  /* Hero */
+  .hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:6px}
+  .kicker{margin:0;font-size:12px;letter-spacing:3px;color:var(--cobalt);font-weight:600}
+  h1{margin:0;font-size:44px;font-weight:300;letter-spacing:-1px;line-height:1.1}
+  .date{margin:4px 0 0;font-size:18px;font-weight:300;color:var(--muted)}
+  .tiles{display:flex;gap:6px;flex-wrap:wrap}
+  .tile{overflow:hidden;width:96px;height:96px;color:#fff;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between}
+  .tile b{font-size:34px;font-weight:300;line-height:1}
+  .tile span{font-size:11.5px;font-weight:600}
+  .t-blue{background:var(--blue)} .t-teal{background:var(--teal)} .t-green{background:var(--green)} .t-orange{background:var(--orange)}
+  .window{margin:0 0 18px;font-size:12px;color:var(--muted)}
+
+  .banner{background:var(--red);color:#fff;padding:10px 14px;margin-bottom:12px;font-weight:600}
+
+  /* Core 3 lines: wide tile */
+  .core{background:var(--cobalt);color:#fff;padding:16px 20px;margin-bottom:18px}
+  .core h2{margin:0 0 6px;font-size:20px;font-weight:300}
+  .core ol{margin:0;padding-left:20px}
+  .core li{margin:3px 0}
+
+  /* Article tiles */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .card{display:grid;grid-template-columns:78px 1fr;background:var(--panel);break-inside:avoid;
+    --c:var(--steel); outline:2px solid transparent;transition:outline-color .12s}
+  .card:hover{outline-color:var(--c)}
+  .card[data-cat="거시"]{--c:var(--violet)}
+  .card[data-cat="국내증시"]{--c:var(--red)}
+  .card[data-cat="해외증시"]{--c:var(--blue)}
+  .card[data-cat^="업종"]{--c:var(--emerald)}
+  .card[data-cat^="정책"]{--c:var(--magenta)}
+  .card .top{background:var(--c);color:#fff;padding:10px 8px;display:flex;flex-direction:column;gap:6px}
+  .rank{font-size:38px;font-weight:300;line-height:1}
+  .tag{font-size:11px;font-weight:600;line-height:1.3}
+  .body{padding:12px 16px 12px 14px;display:flex;flex-direction:column;min-width:0}
+  .src{font-size:11.5px;color:var(--muted)}
+  .card h3{margin:2px 0 8px;font-size:16px;font-weight:600;line-height:1.4;letter-spacing:-.2px}
+  .card h3 a{color:inherit;text-decoration:none}
+  .card h3 a:hover{color:var(--c)}
+  .sum{margin:0 0 8px;padding-left:16px}
+  .sum li{margin:1px 0}
+  .row{font-size:12.5px;margin:4px 0}
+  .row b{display:inline-block;margin-right:6px;padding:0 6px;background:var(--c);color:#fff;font-size:11px;font-weight:600}
+  .link{margin:auto 0 0;padding-top:6px;font-size:12px}
+  .link a{color:var(--c);word-break:break-all;font-weight:600}
+
+  footer{margin-top:20px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+  footer p{margin:3px 0}
+
+  @media (max-width:760px){
+    .grid{grid-template-columns:1fr}
+    h1{font-size:34px}
+    .tile{width:72px;height:72px} .tile b{font-size:24px}
+    .card{grid-template-columns:60px 1fr} .rank{font-size:28px}
+  }
+  @media print{
+    @page{size:A4;margin:8mm}
+    body{font-size:10px}
+    .page{padding:0;max-width:none}
+    h1{font-size:26px} .date{font-size:13px}
+    .tile{width:62px;height:62px;padding:5px 6px} .tile b{font-size:20px} .tile span{font-size:9px}
+    .window{margin-bottom:8px}
+    .core{padding:8px 12px;margin-bottom:8px} .core h2{font-size:14px}
+    .grid{gap:5px}
+    .card{grid-template-columns:44px 1fr} .rank{font-size:22px} .tag{font-size:8.5px}
+    .body{padding:6px 9px} .card h3{font-size:11.5px;margin-bottom:4px}
+    .row{font-size:9.5px} .link{font-size:9px}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div>
+      <p class="kicker">STOCK NEWS CLIPPING</p>
+      <h1>주식 뉴스 클리핑</h1>
+      <p class="date">2026-11-26 목요일</p>
+    </div>
+    <div class="tiles">
+      <div class="tile t-blue"><b>38</b><span>후보</span></div>
+      <div class="tile t-teal"><b>35</b><span>검증 통과</span></div>
+      <div class="tile t-green"><b>10</b><span>선정</span></div>
+      <div class="tile t-orange"><b>9.9</b><span>품질 점수 /10</span></div>
+    </div>
+  </header>
+  <p class="window">생성 2026-11-26 17:00 KST · 수집 기간 2026-11-25 17:00 ~ 2026-11-26 17:00 KST</p>
+
+  <!-- 품질 기준 미달 시에만 사용: <div class="banner">품질 기준 미달 (최종 x.x점) — 사유: ...</div> -->
+
+  <section class="core">
+    <h2>오늘의 핵심 3줄</h2>
+    <ol>
+      <li>한은이 기준금리를 연 3.25%로 올리며 내년 추가 인상을 시사했고, 미국은 10월 PCE가 3.8%로 오르며 12월 FOMC 0.25%포인트 인상이 시장에 완전히 반영됐다.</li>
+      <li>전날 6.16% 급락한 코스피는 4711.21로 0.29% 반등에 그쳤고, 금융위는 증안펀드 투자관리위원회(29일)와 금융지주 회장 긴급회의(30일)를 추진한다.</li>
+      <li>미국 301조 관세 예고·유가 급등·AI주 약세가 겹쳤고, 원/달러 환율은 1,342.7원으로 보합권에 머물렀다.</li>
+    </ol>
+  </section>
+
+  <main class="grid">
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">01</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">세계일보 · 2026-11-26 11:07</span>
+        <h3><a href="https://www.segye.com/newsView/20261126507219" target="_blank" rel="noopener">한은 기준금리 3.25%로 상향…고성장·고물가에 유동성 고삐 죘다</a></h3>
+      <ul class="sum">
+        <li>한은 금통위가 26일 기준금리를 연 3.00%에서 3.25%로 0.25%포인트 인상했다.</li>
+        <li>금통위는 성장세 강화와 목표를 웃도는 물가를 인상 이유로 들었으며, 7·8월 인상과 10월 동결에 이은 재인상이다.</li>
+        <li>성장률 전망은 올해 3.9%·내년 4.1%로 올렸고, 한미 금리차(상단)는 0.75%포인트로 줄었다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>올해 마지막 금통위에서 금리가 다시 올랐고 내년 추가 인상까지 시사해, 오늘 이후 채권·주식 시장 전반의 기준점이 바뀌었다.</p>
+      <p class="row"><b>시사점</b>점도표에서 21개 점 중 15개가 3.50% 이상에 찍혀 내년 한두 차례 추가 인상이 다수 금통위원의 전망으로 드러났다. 한은은 물가·경기 흐름과 금융안정 상황을 함께 점검해 추가 인상 시기를 정하겠다고 밝혀, 어느 한 지표보다 세 축의 흐름이 시기 판단에 함께 반영된다.</p>
+      <p class="link">원문 ▸ <a href="https://www.segye.com/newsView/20261126507219" target="_blank" rel="noopener">https://www.segye.com/newsView/20261126507219</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="국내증시">
+      <div class="top">
+        <span class="rank">02</span>
+        <span class="tag">국내증시</span>
+      </div>
+      <div class="body">
+        <span class="src">파이낸셜뉴스 · 2026-11-26 15:51</span>
+        <h3><a href="https://fnnews.com/news/202611261548115574" target="_blank" rel="noopener">'4800' 찍고 '4700' 마감…반등 코스피, 금리 인상에 뒷심 부족 [fn마감시황]</a></h3>
+      <ul class="sum">
+        <li>코스피는 13.70포인트(0.29%) 오른 4711.21로 마감했고 장중 고가는 4817.77이었다.</li>
+        <li>전날 6.16% 급락 뒤 반등했지만 기준금리 인상과 외국인 매도 전환에 상승폭이 줄었다.</li>
+        <li>개인 1조441억원 순매도, 기관 7509억원 순매수, 외국인 1095억원 순매도였고 SK하이닉스는 2.23% 올랐다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>전날 폭락 이후 첫 거래일의 수급과 금리 인상 당일 반응을 한 번에 보여주는 마감 시황이다.</p>
+      <p class="row"><b>시사점</b>외국인이 장중 순매수에서 마감 순매도로 돌아서, 폭락 뒤 반등이 이어질지는 외국인 수급 방향에 달려 있다.</p>
+      <p class="link">원문 ▸ <a href="https://fnnews.com/news/202611261548115574" target="_blank" rel="noopener">https://fnnews.com/news/202611261548115574</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">03</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">CNBC · 2026-11-25 22:31</span>
+        <h3><a href="https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html" target="_blank" rel="noopener">미 10월 PCE 물가 3.8%로 가속</a></h3>
+      <ul class="sum">
+        <li>연준이 중시하는 10월 PCE 물가가 연 3.8%로 예상과 같았고 9월보다 0.1%포인트 높았다.</li>
+        <li>근원 PCE는 3.3%로 예상을 0.1%포인트 웃돌았고, 3분기 GDP는 연율 4.3%로 수정됐다.</li>
+        <li>10월 개인소득 0.7%·지출 0.3% 증가, 시장은 12월 8~9일 FOMC 0.25%포인트 인상을 완전 반영했다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>미국 물가·성장이 함께 강하게 나오며 12월 연준 인상 기대를 굳힌 지표로, 한은 인상과 함께 한미 긴축 흐름을 확인시켰다.</p>
+      <p class="row"><b>시사점</b>CME FedWatch 기준 2027년 세 번째 인상 확률은 하루 새 약 3분의 1로 낮아져, 내년 인상 횟수 전망 변화가 글로벌 금리와 성장주 흐름을 좌우할 수 있다.</p>
+      <p class="link">원문 ▸ <a href="https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="해외증시">
+      <div class="top">
+        <span class="rank">04</span>
+        <span class="tag">해외증시</span>
+      </div>
+      <div class="body">
+        <span class="src">CNBC · 2026-11-26 02:10</span>
+        <h3><a href="https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html" target="_blank" rel="noopener">기술주 하락했으나 장중 저점서 회복 마감…엔비디아 약 4%↓</a></h3>
+      <ul class="sum">
+        <li>엔비디아가 25일(현지) 약 4% 하락했고 나스닥종합지수는 0.6% 내렸다.</li>
+        <li>젠슨 황 복귀 기대가 식은 가운데 AI 투자 비용 부담과 높은 물가 지표가 매도를 불렀다.</li>
+        <li>마이크론 4%, 오라클 5% 넘게 하락했고 아마존·알파벳 약 2%, 반도체 ETF(SMH) 1% 내렸다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>미국 AI·반도체주 약세는 SK하이닉스·삼성전자 등 국내 반도체 대형주 주가 흐름과 직결된다.</p>
+      <p class="row"><b>시사점</b>AI 인프라 투자의 지속성에 대한 의문과 금리 상승 우려가 겹친 매도여서, 국내 메모리·AI 관련주도 같은 두 요인에 함께 노출돼 있다.</p>
+      <p class="link">원문 ▸ <a href="https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html" target="_blank" rel="noopener">https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="정책·규제">
+      <div class="top">
+        <span class="rank">05</span>
+        <span class="tag">정책·규제</span>
+      </div>
+      <div class="body">
+        <span class="src">헤럴드경제 · 2026-11-26 06:15</span>
+        <h3><a href="https://biz.heraldcorp.com/article/10949544" target="_blank" rel="noopener">美, 中 등 14개 경제주체에 과잉생산 관세…韓은 '15% 상한' 일단 유지</a></h3>
+      <ul class="sum">
+        <li>USTR이 301조 조사 결과로 한국·중국·일본·EU 등 14개 경제주체에 과잉생산 관세를 예고했고, 한국은 자동차·반도체·석유화학이 지목됐다.</li>
+        <li>한국은 7월 강제노동 관세 12.5%와 합쳐도 15% 상한을 넘지 않을 전망이나, 이행이 미흡하면 25%로 오를 여지가 있다.</li>
+        <li>중국에는 20% 관세율이 제시됐고 트럼프 1기 약 25% 관세 품목에는 20%가 추가로 부과되며, 내년 1월 25일 확정된다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>한국 주력 수출 업종이 직접 거론된 새 관세 조치로, 확정까지 두 달간 수출주에 영향을 줄 일정이 정해졌다.</p>
+      <p class="row"><b>시사점</b>15% 상한 유지와 25% 인상 가운데 어느 쪽이 될지는 합의 이행 평가에 걸려 있어, 자동차·반도체·석유화학 업종의 관세 부담 윤곽은 내년 1월 25일 확정안에서 잡힌다.</p>
+      <p class="link">원문 ▸ <a href="https://biz.heraldcorp.com/article/10949544" target="_blank" rel="noopener">https://biz.heraldcorp.com/article/10949544</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="정책·규제">
+      <div class="top">
+        <span class="rank">06</span>
+        <span class="tag">정책·규제</span>
+      </div>
+      <div class="body">
+        <span class="src">이투데이 · 2026-11-26 15:53</span>
+        <h3><a href="https://www.etoday.co.kr/news/view/2653521" target="_blank" rel="noopener">금융위, 5대 금융지주 회장 긴급 소집⋯증안펀드 가동 논의</a></h3>
+      <ul class="sum">
+        <li>금융위가 30일 이억원 위원장 주재로 5대 금융지주 회장 등이 참석하는 긴급점검회의를 추진한다.</li>
+        <li>최근 증시 급락 대응으로, 29일에는 증권시장안정펀드 투자관리위원회가 먼저 열린다.</li>
+        <li>2020년 약정 총액은 10조7600억원이며, 산업은행은 출자기관에 추가 출자 여력을 문의했다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>폭락장 이후 당국의 시장안정 조치가 29·30일 구체적인 회의 일정으로 나와, 다음 주 초 수급을 판단할 직접 근거가 된다.</p>
+      <p class="row"><b>시사점</b>29일 증안펀드 투자관리위원회 개최에 이어, 30일 '금융권 시장안정 긴급 점검회의'에서는 10조원대 증안펀드 가동·확대 방안이 주요 안건으로 다뤄질 것으로 보인다. 산업은행이 기존 출자 약정금의 집행 가능 여부와 추가 출자 여력을 파악하고 있어 실제로 동원 가능한 자금 범위가 당국 대응의 실효성을 좌우한다.</p>
+      <p class="link">원문 ▸ <a href="https://www.etoday.co.kr/news/view/2653521" target="_blank" rel="noopener">https://www.etoday.co.kr/news/view/2653521</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">07</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">연합뉴스 · 2026-11-26 05:51</span>
+        <h3><a href="https://www.yna.co.kr/view/AKR20261126008300072" target="_blank" rel="noopener">국제유가, 후티 사우디 정유시설 공격에 급등…브렌트 3.5%↑</a></h3>
+      <ul class="sum">
+        <li>25일 브렌트유 1월물은 3.21달러(3.51%) 오른 94.61달러, WTI는 1.63달러 오른 83.68달러에 마감했다.</li>
+        <li>후티가 사우디 최대 정유시설인 라스 타누라와 리야드 금융지구를 공격했다고 주장한 것이 계기였다.</li>
+        <li>PVM은 지정학적 위험 프리미엄 상승을 원인으로 꼽았고, 29일 OPEC+가 내년 생산 정책을 정한다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>사우디 최대 정유시설이 공격 대상으로 거론되며 브렌트유가 하루 3.5% 뛰어, 원유를 수입하는 국내 기업의 에너지 비용 부담과 직결되는 재료다.</p>
+      <p class="row"><b>시사점</b>PVM은 추수감사절 연휴 전 매도 포지션 청산 가능성도 함께 거론했다. 29일 OPEC+ 결정 뒤에도 유가가 오른 수준을 지키는지가 이번 급등의 지속성을 판단하는 기준이다.</p>
+      <p class="link">원문 ▸ <a href="https://www.yna.co.kr/view/AKR20261126008300072" target="_blank" rel="noopener">https://www.yna.co.kr/view/AKR20261126008300072</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="업종·종목">
+      <div class="top">
+        <span class="rank">08</span>
+        <span class="tag">업종·종목</span>
+      </div>
+      <div class="body">
+        <span class="src">연합뉴스(블룸버그 인용) · 2026-11-26 14:42</span>
+        <h3><a href="https://www.yna.co.kr/view/AKR20261126127200009" target="_blank" rel="noopener">중국 화웨이, 삼성·하이닉스 따라잡을 새 HBM 공개 준비</a></h3>
+      <ul class="sum">
+        <li>블룸버그는 화웨이가 삼성·SK하이닉스 양산품보다 데이터 핀 밀도를 2배로 높인 HBM을 개발했다고 전했다.</li>
+        <li>내년 2월 샌프란시스코 학회에서 발표할 논문 제목으로 드러났으나, 실제 구현 수준은 확실치 않다.</li>
+        <li>화웨이는 질의에 즉답하지 않았고, 2031년까지 1.4나노미터 공정 수준 성능의 반도체 생산을 목표로 한다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>HBM은 국내 메모리 양사의 핵심 성장축이어서, 미국 AI·반도체주가 약세를 보인 날 나온 중국 경쟁사의 추격 소식은 오늘 국내 반도체주 흐름을 읽는 데 참고할 재료다.</p>
+      <p class="row"><b>시사점</b>아직 논문 제목 단계라 구현 수준은 확인되지 않았고, 화웨이 HBM의 실제 경쟁력은 내년 2월 학회 발표 내용이 나와야 드러난다.</p>
+      <p class="link">원문 ▸ <a href="https://www.yna.co.kr/view/AKR20261126127200009" target="_blank" rel="noopener">https://www.yna.co.kr/view/AKR20261126127200009</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="업종·종목">
+      <div class="top">
+        <span class="rank">09</span>
+        <span class="tag">업종·종목</span>
+      </div>
+      <div class="body">
+        <span class="src">한국경제 · 2026-11-26 09:46</span>
+        <h3><a href="https://www.hankyung.com/article/2026112612776" target="_blank" rel="noopener">블랙프라이데이 휩쓴 K뷰티…화장품주 연일 강세</a></h3>
+      <ul class="sum">
+        <li>메리츠증권 집계로 화장품 업종지수는 사흘간 12% 올랐고 같은 기간 코스피는 3.5% 내렸다.</li>
+        <li>메리츠증권 애널리스트는 블랙프라이데이 e커머스 선전, 낮아진 밸류에이션, 반도체 이탈 자금 일부 유입을 배경으로 봤다.</li>
+        <li>사흘간 실리콘투 약 25%, 에이피알·코스메카코리아 약 24% 올랐고, 26일 오전 9시28분에도 오름세였다(09:46 기사 기준).</li>
+      </ul>
+      <p class="row"><b>선정이유</b>지수 급락 속에서도 거꾸로 오른 업종으로, 폭락장에서 업종별 주가 흐름이 크게 엇갈리고 있음을 보여준다.</p>
+      <p class="row"><b>시사점</b>블랙프라이데이 판매 호조와 밸류에이션 매력이 겹친 강세여서, 업종 재평가가 이어지려면 판매 호조가 실제 수출 실적으로 확인돼야 한다. 내년 1~2월 화장품 수출과 기업별 매출 지표가 그 첫 확인점이다.</p>
+      <p class="link">원문 ▸ <a href="https://www.hankyung.com/article/2026112612776" target="_blank" rel="noopener">https://www.hankyung.com/article/2026112612776</a></p>
+      </div>
+    </article>
+
+    <article class="card" data-cat="거시">
+      <div class="top">
+        <span class="rank">10</span>
+        <span class="tag">거시</span>
+      </div>
+      <div class="body">
+        <span class="src">연합뉴스 · 2026-11-26 16:11</span>
+        <h3><a href="https://www.yna.co.kr/view/AKR20261126095751002" target="_blank" rel="noopener">원/달러 환율, 금리 인상에도 보합권…전날보다 0.5원↓(종합)</a></h3>
+      <ul class="sum">
+        <li>26일 원/달러 환율 오후 3시 30분 기준가는 전날보다 0.5원 내린 1,342.7원으로 집계됐다.</li>
+        <li>금리 결정과 매파적 스탠스가 관찰되며 하락해 총재 회견 1분 전 1,339.3원으로 장중 저점을 찍었다.</li>
+        <li>반도체 수출기업 네고가 상승을 막았으나 27일 삼성전자 배당 역송금 경계감이 맞서 보합권에 머물렀다.</li>
+      </ul>
+      <p class="row"><b>선정이유</b>기준금리 인상 당일 외환시장이 어떻게 반응했는지 보여주는 기사로, 금리 결정이 원화에 준 영향을 수치로 확인시켜 준다.</p>
+      <p class="row"><b>시사점</b>한미 금리차 축소는 원화 강세 요인이지만 인상 기조가 선반영돼 환율이 보합에 그쳤고, 27일 삼성전자 배당금 지급 전후 외국인 역송금 규모에 따라 단기 환율 방향이 갈린다.</p>
+      <p class="link">원문 ▸ <a href="https://www.yna.co.kr/view/AKR20261126095751002" target="_blank" rel="noopener">https://www.yna.co.kr/view/AKR20261126095751002</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>출처: 연합뉴스(3), CNBC(2), 세계일보, 파이낸셜뉴스, 헤럴드경제, 이투데이, 한국경제</p>
+    <p>본 브리핑은 정보 제공용이며 투자 권유가 아닙니다. 투자 판단과 책임은 본인에게 있습니다. 요약은 원문을 바탕으로 재구성했으며 저작권은 각 언론사에 있습니다.</p>
+  </footer>
+</div>
+</body>
+</html>
